@@ -1,0 +1,11 @@
+Name,Monthly_Charge,Amount_Paid,Status
+Flat UG1,1500,1500,Paid
+Flat UG2,1500,0,Unpaid
+Flat 101,1500,1500,Paid
+Flat 102,1500,500,Partial
+Flat 201,1500,1500,Paid
+Flat 202,1500,0,Unpaid
+Flat 301,1500,1500,Paid
+Flat 302,1500,1500,Paid
+Flat 401,1500,1500,Paid
+Flat 402,1500,0,Unpaid
